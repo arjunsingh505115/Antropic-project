@@ -2,7 +2,7 @@
   "paused": false,
   "learn_count": 13,
   "last_learn": "2026-11-15T18:17:35Z",
-  "score": 97,
+  "score": 98,
   "history": [
     {
       "at": "2026-11-11T21:40:21Z",
@@ -71,24 +71,6 @@
     }
   ],
   "brain": [
-    {
-      "at": "2026-11-15T20:43:16Z",
-      "chuna": [
-        "Har baar: data kitna purana hai batao",
-        "research: Toonistaan ke liye free 3D cartoon tools 2026",
-        "research: ",
-        "sujhav: OpenYug aur Arjun Engine ko aur taakatwar kaise banayein"
-      ],
-      "wajah": [
-        "Swag ke 2 aadesh bache hain",
-        "har run nayi research",
-        "is hafte ke sujhav abhi nahi likhe"
-      ],
-      "hua": [
-        "research:  (nahi hua)",
-        "sujhav: OpenYug aur Arjun Engine ko aur taakatwar kaise banayein"
-      ]
-    },
     {
       "at": "2026-11-16T02:09:16Z",
       "chuna": [
@@ -1108,6 +1090,23 @@
     },
     {
       "at": "2026-12-10T10:23:11Z",
+      "chuna": [
+        "Har baar: data kitna purana hai batao",
+        "research: ",
+        "likho: Swag ke liye 3 line ki seedhi baat (kya sudharna chahiye)"
+      ],
+      "wajah": [
+        "Swag ke 1 aadesh bache hain",
+        "har run nayi research",
+        "aaj ke din ki pehli baat likhni hai"
+      ],
+      "hua": [
+        "research:  (nahi hua)",
+        "likho: Swag ke liye 3 line ki seedhi baat (kya sudharna chahiye)"
+      ]
+    },
+    {
+      "at": "2026-12-11T05:51:12Z",
       "chuna": [
         "Har baar: data kitna purana hai batao",
         "research: ",
