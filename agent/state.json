@@ -72,23 +72,6 @@
   ],
   "brain": [
     {
-      "at": "2026-11-25T14:19:57Z",
-      "chuna": [
-        "Har baar: data kitna purana hai batao",
-        "research: ",
-        "likho: Swag ke liye 3 line ki seedhi baat (kya sudharna chahiye)"
-      ],
-      "wajah": [
-        "Swag ke 1 aadesh bache hain",
-        "har run nayi research",
-        "aaj ke din ki pehli baat likhni hai"
-      ],
-      "hua": [
-        "research:  (nahi hua)",
-        "likho: Swag ke liye 3 line ki seedhi baat (kya sudharna chahiye)"
-      ]
-    },
-    {
       "at": "2026-11-26T00:19:05Z",
       "chuna": [
         "Har baar: data kitna purana hai batao",
@@ -1099,9 +1082,29 @@
         "research:  (nahi hua)",
         "likho: Swag ke liye 3 line ki seedhi baat (kya sudharna chahiye)"
       ]
+    },
+    {
+      "at": "2026-12-21T05:36:59Z",
+      "chuna": [
+        "Har baar: data kitna purana hai batao",
+        "research: ",
+        "likho: Swag ke liye 3 line ki seedhi baat (kya sudharna chahiye)",
+        "sujhav: OpenYug aur Arjun Engine ko aur taakatwar kaise banayein"
+      ],
+      "wajah": [
+        "Swag ke 1 aadesh bache hain",
+        "har run nayi research",
+        "aaj ke din ki pehli baat likhni hai",
+        "is hafte ke sujhav abhi nahi likhe"
+      ],
+      "hua": [
+        "research:  (nahi hua)",
+        "likho: Swag ke liye 3 line ki seedhi baat (kya sudharna chahiye)",
+        "sujhav: OpenYug aur Arjun Engine ko aur taakatwar kaise banayein"
+      ]
     }
   ],
-  "last_sujhav_week": "2026-W51",
+  "last_sujhav_week": "2026-W52",
   "research_index": 2,
   "research_count": 2
 }
